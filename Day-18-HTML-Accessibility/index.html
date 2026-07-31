@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Day 18 learning HTML Accessibility (A11Y) using semantic HTML and accessible form elements."
+    />
+
+    <title>Day 18 | HTML Accessibility (A11Y)</title>
+  </head>
+
+  <body>
+    <header>
+      <h1>HTML Accessibility (A11Y)</h1>
+
+      <p>
+        Accessibility ensures that websites are usable by everyone, including
+        people with disabilities.
+      </p>
+    </header>
+
+    <hr />
+
+    <nav>
+      <h2>Navigation</h2>
+
+      <ul>
+        <li>
+          <a href="#about"> About Accessibility </a>
+        </li>
+
+        <li>
+          <a href="#contact"> Contact Form </a>
+        </li>
+
+        <li>
+          <a href="#benefits"> Benefits </a>
+        </li>
+      </ul>
+    </nav>
+
+    <hr />
+
+    <main>
+      <!-- About -->
+
+      <section id="about">
+        <h2>What is Accessibility?</h2>
+
+        <p>
+          Web Accessibility (A11Y) is the practice of building websites that
+          everyone can use, including people with visual, hearing, motor or
+          cognitive disabilities.
+        </p>
+
+        <img
+          src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600"
+          alt="Person using a laptop to access an accessible website"
+          width="400"
+        />
+      </section>
+
+      <hr />
+
+      <!-- Contact Form -->
+
+      <section id="contact">
+        <h2>Accessible Contact Form</h2>
+
+        <form action="#" method="post">
+          <fieldset>
+            <legend>Contact Information</legend>
+
+            <p>
+              <label for="name"> Full Name </label>
+
+              <br />
+
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Enter your name"
+                required
+                tabindex="1"
+              />
+            </p>
+
+            <p>
+              <label for="email"> Email Address </label>
+
+              <br />
+
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Enter your email"
+                required
+                tabindex="2"
+              />
+            </p>
+
+            <p>
+              <label for="message"> Message </label>
+
+              <br />
+
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                cols="40"
+                placeholder="Write your message"
+                tabindex="3"
+              ></textarea>
+            </p>
+
+            <button type="submit" tabindex="4">Send Message</button>
+          </fieldset>
+        </form>
+      </section>
+
+      <hr />
+
+      <!-- Best Practices -->
+
+      <section id="benefits">
+        <h2>Accessibility Best Practices</h2>
+
+        <ul>
+          <li>Use semantic HTML elements.</li>
+
+          <li>Write meaningful alt text for images.</li>
+
+          <li>Connect labels with form fields.</li>
+
+          <li>Use descriptive link text.</li>
+
+          <li>Maintain proper heading hierarchy.</li>
+
+          <li>Support keyboard navigation.</li>
+        </ul>
+      </section>
+
+      <hr />
+
+      <!-- Helpful Links -->
+
+      <section>
+        <h2>Helpful Resources</h2>
+
+        <p>
+          <a href="https://www.w3.org/WAI/" target="_blank" rel="noopener">
+            W3C Web Accessibility Initiative
+          </a>
+        </p>
+
+        <p>
+          <a
+            href="https://developer.mozilla.org/en-US/docs/Learn/Accessibility"
+            target="_blank"
+            rel="noopener"
+          >
+            MDN Accessibility Guide
+          </a>
+        </p>
+      </section>
+    </main>
+
+    <hr />
+
+    <footer>
+      <p>© 2026 Subhash Yadav | Day 18 HTML5 Learning Journey</p>
+    </footer>
+  </body>
+</html>

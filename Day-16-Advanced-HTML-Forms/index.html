@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Day 16 learning advanced HTML form elements including select, textarea, button, fieldset, legend and datalist."
+    />
+
+    <title>Day 16 | Advanced HTML Form Elements</title>
+  </head>
+
+  <body>
+    <header>
+      <h1>Advanced HTML Form Elements</h1>
+
+      <p>
+        Modern websites use advanced form elements to collect user information
+        efficiently and improve the overall user experience.
+      </p>
+    </header>
+
+    <hr />
+
+    <main>
+      <section>
+        <h2>Job Application Form</h2>
+
+        <p>
+          Complete the following form to apply for a Software Developer
+          position.
+        </p>
+
+        <form action="#" method="post">
+          <!-- Personal Information -->
+
+          <fieldset>
+            <legend>Personal Information</legend>
+
+            <p>
+              <label for="full-name"> Full Name </label>
+
+              <br />
+
+              <input
+                type="text"
+                id="full-name"
+                name="fullName"
+                placeholder="Enter your full name"
+                required
+              />
+            </p>
+
+            <p>
+              <label for="email"> Email Address </label>
+
+              <br />
+
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Enter your email"
+                required
+              />
+            </p>
+
+            <p>
+              <label for="country"> Country </label>
+
+              <br />
+
+              <select id="country" name="country" required>
+                <option value="">Select Country</option>
+
+                <option>India</option>
+
+                <option>USA</option>
+
+                <option>Canada</option>
+
+                <option>Australia</option>
+              </select>
+            </p>
+          </fieldset>
+
+          <br />
+
+          <!-- Skills -->
+
+          <fieldset>
+            <legend>Technical Skills</legend>
+
+            <p>
+              <label for="skill"> Primary Skill </label>
+
+              <br />
+
+              <input
+                list="skills"
+                id="skill"
+                name="skill"
+                placeholder="Search your skill"
+              />
+
+              <datalist id="skills">
+                <option value="HTML5"></option>
+
+                <option value="CSS3"></option>
+
+                <option value="JavaScript"></option>
+
+                <option value="C#"></option>
+
+                <option value="ASP.NET Core"></option>
+
+                <option value="SQL Server"></option>
+              </datalist>
+            </p>
+          </fieldset>
+
+          <br />
+
+          <!-- About -->
+
+          <fieldset>
+            <legend>About You</legend>
+
+            <p>
+              <label for="message"> Tell us about yourself </label>
+
+              <br />
+
+              <textarea
+                id="message"
+                name="message"
+                rows="6"
+                cols="50"
+                placeholder="Write a short introduction..."
+              ></textarea>
+            </p>
+          </fieldset>
+
+          <br />
+
+          <!-- Buttons -->
+
+          <button type="submit">Submit Application</button>
+
+          <button type="reset">Reset Form</button>
+        </form>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>Advanced Form Elements Used</h2>
+
+        <table border="1">
+          <caption>
+            HTML Form Elements
+          </caption>
+
+          <thead>
+            <tr>
+              <th>Element</th>
+
+              <th>Purpose</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>&lt;select&gt;</td>
+
+              <td>Creates a dropdown list.</td>
+            </tr>
+
+            <tr>
+              <td>&lt;option&gt;</td>
+
+              <td>Represents an item inside a dropdown.</td>
+            </tr>
+
+            <tr>
+              <td>&lt;textarea&gt;</td>
+
+              <td>Accepts multi-line text.</td>
+            </tr>
+
+            <tr>
+              <td>&lt;button&gt;</td>
+
+              <td>Creates clickable buttons.</td>
+            </tr>
+
+            <tr>
+              <td>&lt;fieldset&gt;</td>
+
+              <td>Groups related form controls.</td>
+            </tr>
+
+            <tr>
+              <td>&lt;legend&gt;</td>
+
+              <td>Provides a title for a fieldset.</td>
+            </tr>
+
+            <tr>
+              <td>&lt;datalist&gt;</td>
+
+              <td>Provides autocomplete suggestions.</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>Real-World Applications</h2>
+
+        <ul>
+          <li>Registration Forms</li>
+
+          <li>Job Application Forms</li>
+
+          <li>Contact Forms</li>
+
+          <li>Booking Systems</li>
+
+          <li>Online Surveys</li>
+
+          <li>E-Commerce Checkout Pages</li>
+        </ul>
+      </section>
+    </main>
+
+    <hr />
+
+    <footer>
+      <p>© 2026 Subhash Yadav | Day 16 HTML5 Learning Journey</p>
+    </footer>
+  </body>
+</html>

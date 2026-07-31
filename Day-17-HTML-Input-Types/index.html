@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Day 17 learning HTML5 input types with a professional employee registration form."
+    />
+
+    <title>Day 17 | HTML Input Types</title>
+  </head>
+
+  <body>
+    <header>
+      <h1>HTML5 Input Types</h1>
+
+      <p>
+        HTML5 provides specialized input types that improve user experience and
+        make form validation easier.
+      </p>
+    </header>
+
+    <hr />
+
+    <main>
+      <section>
+        <h2>Employee Registration Form</h2>
+
+        <p>Complete the registration form using different HTML5 input types.</p>
+
+        <form action="#" method="post">
+          <fieldset>
+            <legend>Personal Information</legend>
+
+            <p>
+              <label for="fullname"> Full Name </label>
+
+              <br />
+
+              <input
+                type="text"
+                id="fullname"
+                name="fullname"
+                placeholder="Enter your full name"
+                required
+              />
+            </p>
+
+            <p>
+              <label for="email"> Email Address </label>
+
+              <br />
+
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Enter your email"
+                required
+              />
+            </p>
+
+            <p>
+              <label for="password"> Password </label>
+
+              <br />
+
+              <input
+                type="password"
+                id="password"
+                name="password"
+                placeholder="Create a password"
+                required
+              />
+            </p>
+
+            <p>
+              <label for="age"> Age </label>
+
+              <br />
+
+              <input
+                type="number"
+                id="age"
+                name="age"
+                min="18"
+                max="60"
+                required
+              />
+            </p>
+
+            <p>
+              <label for="phone"> Phone Number </label>
+
+              <br />
+
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                placeholder="+91 9876543210"
+              />
+            </p>
+
+            <p>
+              <label for="website"> Portfolio Website </label>
+
+              <br />
+
+              <input
+                type="url"
+                id="website"
+                name="website"
+                placeholder="https://example.com"
+              />
+            </p>
+          </fieldset>
+
+          <br />
+
+          <fieldset>
+            <legend>Professional Details</legend>
+
+            <p>
+              <label for="joining-date"> Joining Date </label>
+
+              <br />
+
+              <input type="date" id="joining-date" name="joiningDate" />
+            </p>
+
+            <p>
+              <label for="interview-time"> Interview Time </label>
+
+              <br />
+
+              <input type="time" id="interview-time" name="interviewTime" />
+            </p>
+
+            <p>
+              <label for="favorite-color"> Favorite Theme Color </label>
+
+              <br />
+
+              <input type="color" id="favorite-color" name="favoriteColor" />
+            </p>
+
+            <p>
+              <label for="experience"> Experience Level </label>
+
+              <br />
+
+              <input
+                type="range"
+                id="experience"
+                name="experience"
+                min="0"
+                max="10"
+                value="5"
+              />
+            </p>
+
+            <p>
+              <label for="resume"> Upload Resume </label>
+
+              <br />
+
+              <input type="file" id="resume" name="resume" />
+            </p>
+          </fieldset>
+
+          <br />
+
+          <fieldset>
+            <legend>Search</legend>
+
+            <p>
+              <label for="technology"> Search Technology </label>
+
+              <br />
+
+              <input
+                type="search"
+                id="technology"
+                name="technology"
+                placeholder="Search technology"
+              />
+            </p>
+          </fieldset>
+
+          <input type="hidden" name="applicationStatus" value="Pending" />
+
+          <br />
+
+          <button type="submit">Submit Application</button>
+
+          <button type="reset">Reset Form</button>
+        </form>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>HTML5 Input Types Used</h2>
+
+        <table border="1">
+          <caption>
+            HTML5 Input Types
+          </caption>
+
+          <thead>
+            <tr>
+              <th>Input Type</th>
+
+              <th>Purpose</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>text</td>
+
+              <td>Accepts plain text.</td>
+            </tr>
+
+            <tr>
+              <td>email</td>
+
+              <td>Accepts email addresses.</td>
+            </tr>
+
+            <tr>
+              <td>password</td>
+
+              <td>Hides entered characters.</td>
+            </tr>
+
+            <tr>
+              <td>number</td>
+
+              <td>Accepts numeric values.</td>
+            </tr>
+
+            <tr>
+              <td>date</td>
+
+              <td>Selects a date.</td>
+            </tr>
+
+            <tr>
+              <td>time</td>
+
+              <td>Selects a time.</td>
+            </tr>
+
+            <tr>
+              <td>color</td>
+
+              <td>Opens a color picker.</td>
+            </tr>
+
+            <tr>
+              <td>file</td>
+
+              <td>Uploads files.</td>
+            </tr>
+
+            <tr>
+              <td>range</td>
+
+              <td>Creates a slider.</td>
+            </tr>
+
+            <tr>
+              <td>search</td>
+
+              <td>Creates a search field.</td>
+            </tr>
+
+            <tr>
+              <td>tel</td>
+
+              <td>Accepts phone numbers.</td>
+            </tr>
+
+            <tr>
+              <td>url</td>
+
+              <td>Accepts website URLs.</td>
+            </tr>
+
+            <tr>
+              <td>hidden</td>
+
+              <td>Stores hidden values.</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>Real-World Applications</h2>
+
+        <ul>
+          <li>User Registration Systems</li>
+
+          <li>Employee Management Systems</li>
+
+          <li>Appointment Booking</li>
+
+          <li>Resume Upload Forms</li>
+
+          <li>Customer Feedback Forms</li>
+
+          <li>Online Job Applications</li>
+        </ul>
+      </section>
+    </main>
+
+    <hr />
+
+    <footer>
+      <p>© 2026 Subhash Yadav | Day 17 HTML5 Learning Journey</p>
+    </footer>
+  </body>
+</html>

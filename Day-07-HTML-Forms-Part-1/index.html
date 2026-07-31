@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Day 07 learning HTML forms and common input elements"
+    />
+
+    <title>Day 07 | HTML Forms - Part 1</title>
+  </head>
+
+  <body>
+    <header>
+      <h1>HTML Forms - Part 1</h1>
+
+      <p>
+        HTML forms are used to collect user information and send it to a server
+        for processing.
+      </p>
+    </header>
+
+    <hr />
+
+    <main>
+      <!-- Introduction -->
+
+      <section>
+        <h2>Student Registration Form</h2>
+
+        <p>
+          The following form demonstrates the most commonly used HTML form
+          elements.
+        </p>
+      </section>
+
+      <hr />
+
+      <!-- Registration Form -->
+
+      <section>
+        <form action="#" method="post">
+          <!-- Full Name -->
+
+          <label for="fullname"> Full Name </label>
+
+          <br />
+
+          <input
+            type="text"
+            id="fullname"
+            name="fullname"
+            placeholder="Enter your full name"
+          />
+
+          <br /><br />
+
+          <!-- Email -->
+
+          <label for="email"> Email Address </label>
+
+          <br />
+
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Enter your email"
+          />
+
+          <br /><br />
+
+          <!-- Password -->
+
+          <label for="password"> Password </label>
+
+          <br />
+
+          <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="Enter password"
+          />
+
+          <br /><br />
+
+          <!-- Age -->
+
+          <label for="age"> Age </label>
+
+          <br />
+
+          <input type="number" id="age" name="age" min="18" max="60" />
+
+          <br /><br />
+
+          <!-- Gender -->
+
+          <label> Gender </label>
+
+          <br />
+
+          <input type="radio" id="male" name="gender" value="Male" />
+
+          <label for="male"> Male </label>
+
+          <br />
+
+          <input type="radio" id="female" name="gender" value="Female" />
+
+          <label for="female"> Female </label>
+
+          <br /><br />
+
+          <!-- Skills -->
+
+          <label> Skills </label>
+
+          <br />
+
+          <input type="checkbox" id="html" name="skills" value="HTML" />
+
+          <label for="html"> HTML </label>
+
+          <br />
+
+          <input type="checkbox" id="css" name="skills" value="CSS" />
+
+          <label for="css"> CSS </label>
+
+          <br />
+
+          <input
+            type="checkbox"
+            id="javascript"
+            name="skills"
+            value="JavaScript"
+          />
+
+          <label for="javascript"> JavaScript </label>
+
+          <br /><br />
+
+          <!-- Submit Button -->
+
+          <input type="submit" value="Register" />
+        </form>
+      </section>
+
+      <hr />
+
+      <!-- Input Types -->
+
+      <section>
+        <h2>Input Types Used</h2>
+
+        <ul>
+          <li>text</li>
+
+          <li>email</li>
+
+          <li>password</li>
+
+          <li>number</li>
+
+          <li>radio</li>
+
+          <li>checkbox</li>
+
+          <li>submit</li>
+        </ul>
+      </section>
+
+      <hr />
+
+      <!-- Applications -->
+
+      <section>
+        <h2>Real-World Applications</h2>
+
+        <ul>
+          <li>Student Registration</li>
+
+          <li>User Login</li>
+
+          <li>Contact Forms</li>
+
+          <li>Job Applications</li>
+
+          <li>Online Booking</li>
+
+          <li>Customer Feedback</li>
+        </ul>
+      </section>
+    </main>
+
+    <hr />
+
+    <footer>
+      <p>© 2026 Subhash Yadav | Day 07 HTML5 Learning Journey</p>
+    </footer>
+  </body>
+</html>

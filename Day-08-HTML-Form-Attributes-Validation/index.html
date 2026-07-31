@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Day 08 learning HTML form attributes and validation"
+    />
+
+    <title>Day 08 | HTML Form Attributes & Validation</title>
+  </head>
+
+  <body>
+    <header>
+      <h1>HTML Form Attributes & Validation</h1>
+
+      <p>
+        Form attributes improve user experience by guiding users and validating
+        input before submission.
+      </p>
+    </header>
+
+    <hr />
+
+    <main>
+      <!-- Registration Form -->
+
+      <section>
+        <h2>User Registration Form</h2>
+
+        <p>
+          This form demonstrates commonly used HTML form attributes for
+          validation.
+        </p>
+
+        <form action="#" method="post">
+          <!-- Full Name -->
+
+          <label for="fullname"> Full Name </label>
+
+          <br />
+
+          <input
+            type="text"
+            id="fullname"
+            name="fullname"
+            placeholder="Enter your full name"
+            maxlength="30"
+            required
+          />
+
+          <br /><br />
+
+          <!-- Email -->
+
+          <label for="email"> Email Address </label>
+
+          <br />
+
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Enter your email address"
+            required
+          />
+
+          <br /><br />
+
+          <!-- Password -->
+
+          <label for="password"> Password </label>
+
+          <br />
+
+          <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="Create a password"
+            maxlength="20"
+            required
+          />
+
+          <br /><br />
+
+          <!-- Age -->
+
+          <label for="age"> Age </label>
+
+          <br />
+
+          <input type="number" id="age" name="age" min="18" max="60" required />
+
+          <br /><br />
+
+          <!-- Employee ID -->
+
+          <label for="employeeid"> Employee ID </label>
+
+          <br />
+
+          <input
+            type="text"
+            id="employeeid"
+            name="employeeid"
+            value="EMP2026"
+            readonly
+          />
+
+          <br /><br />
+
+          <!-- Country -->
+
+          <label for="country"> Country </label>
+
+          <br />
+
+          <input
+            type="text"
+            id="country"
+            name="country"
+            value="India"
+            disabled
+          />
+
+          <br /><br />
+
+          <!-- Submit -->
+
+          <input type="submit" value="Register" />
+        </form>
+      </section>
+
+      <hr />
+
+      <!-- Form Attributes -->
+
+      <section>
+        <h2>Common Form Attributes</h2>
+
+        <ul>
+          <li>
+            <strong>placeholder</strong> – Displays a hint inside the input
+            field.
+          </li>
+
+          <li><strong>required</strong> – Makes a field mandatory.</li>
+
+          <li>
+            <strong>readonly</strong> – Allows users to view but not edit the
+            value.
+          </li>
+
+          <li><strong>disabled</strong> – Disables the input field.</li>
+
+          <li><strong>maxlength</strong> – Limits the number of characters.</li>
+
+          <li><strong>min</strong> – Specifies the minimum value.</li>
+
+          <li><strong>max</strong> – Specifies the maximum value.</li>
+        </ul>
+      </section>
+
+      <hr />
+
+      <!-- Applications -->
+
+      <section>
+        <h2>Real-World Applications</h2>
+
+        <ul>
+          <li>User Registration Forms</li>
+
+          <li>Login Pages</li>
+
+          <li>Job Application Forms</li>
+
+          <li>Contact Forms</li>
+
+          <li>Feedback Forms</li>
+
+          <li>E-Commerce Checkout Forms</li>
+        </ul>
+      </section>
+    </main>
+
+    <hr />
+
+    <footer>
+      <p>© 2026 Subhash Yadav | Day 08 HTML5 Learning Journey</p>
+    </footer>
+  </body>
+</html>
